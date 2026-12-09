@@ -1,0 +1,6 @@
+{
+  "name": "Bishnoi App Studio",
+  "description": "Multi-module business portal featuring Curtain & Tailoring work management for Kothis and villages, Gatta Factory corrugated box & bundle order system, interactive Games & Demos runner, and App Studio Feature Builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

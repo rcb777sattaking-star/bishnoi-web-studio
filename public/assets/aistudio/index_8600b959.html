@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bishnoi Web Design — वेबसाइट और ऐप सेवाएं</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f1f5f9;
+      color: #0f172a;
+      line-height: 1.6;
+    }
+    header {
+      background: #0f172a;
+      color: #ffffff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+    }
+    .nav-wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 14px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #ffffff;
+      text-decoration: none;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      font-size: 0.92rem;
+      padding: 6px 10px;
+      border-radius: 6px;
+      background: rgba(255,255,255,0.08);
+    }
+    nav a:hover {
+      background: rgba(255,255,255,0.18);
+      color: #ffffff;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+    }
+    .hero {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 24px 20px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+      margin-bottom: 22px;
+    }
+    .hero h1 {
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+      color: #0f172a;
+    }
+    .hero p {
+      color: #475569;
+      margin-bottom: 16px;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-wa {
+      background: #16a34a;
+      color: #ffffff;
+    }
+    .btn-call {
+      background: #2563eb;
+      color: #ffffff;
+    }
+    .btn-secondary {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+    .section-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin: 22px 0 12px;
+      color: #0f172a;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
+      border: 1px solid #e2e8f0;
+    }
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+      color: #1e293b;
+    }
+    .card p {
+      font-size: 0.92rem;
+      color: #475569;
+      margin-bottom: 12px;
+    }
+    .card a {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #2563eb;
+      text-decoration: none;
+    }
+    .contact-box {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 20px;
+      margin-top: 22px;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
+      border-left: 4px solid #16a34a;
+    }
+    .contact-box p {
+      color: #334155;
+      margin-bottom: 12px;
+    }
+    #checkResult {
+      margin-top: 12px;
+      padding: 12px;
+      background: #eff6ff;
+      border-left: 4px solid #2563eb;
+      border-radius: 8px;
+      display: none;
+      color: #1e3a8a;
+      font-weight: 500;
+    }
+    footer {
+      text-align: center;
+      color: #64748b;
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">Bishnoi Web Design</a>
+      <nav aria-label="मुख्य मेनू">
+        <a href="index.html">होम</a>
+        <a href="#services">सर्विसेज</a>
+        <a href="services.html">सेवा पेज</a>
+        <a href="contact.html">संपर्क करें</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>व्यवसाय, दुकान, स्कूल और ऐप के लिए डिजिटल समाधान</h1>
+      <p>आसान, तेज़ और मोबाइल-फ्रेंडली वेबसाइट व वेब पेज डिज़ाइन। सीधे WhatsApp या कॉल पर बात करें।</p>
+      <div class="btn-row">
+        <a class="btn btn-wa" href="https://wa.me/919034742555?text=Namaste%20Bishnoi%20Web%20Design%2C%20mujhe%20website%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">WhatsApp पर चैट करें</a>
+        <a class="btn btn-call" href="tel:+919034742555">कॉल करें: +91 90347-42555</a>
+        <button class="btn btn-secondary" onclick="document.getElementById('checkResult').style.display='block'">पेज स्टेटस जांचें</button>
+      </div>
+      <div id="checkResult">बढ़िया! यह अपडेटेड वेबसाइट पेज बिल्कुल सही चल रहा है।</div>
+    </section>
+
+    <h2 class="section-title" id="services">हमारी मुख्य सर्विसेज</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>बिजनेस वेबसाइट</h3>
+        <p>दुकान, कृषि, रिटेल और लोकल बिज़नेस के लिए साफ़ और तेज़ वेबसाइट पेज।</p>
+        <a href="services.html">विवरण देखें →</a>
+      </div>
+      <div class="card">
+        <h3>स्कूल और संस्थान पेज</h3>
+        <p>सूचना, कोर्स, एडमिशन और संपर्क जानकारी के लिए सरल वेब लेआउट।</p>
+        <a href="services.html">विवरण देखें →</a>
+      </div>
+      <div class="card">
+        <h3>डिलीवरी व लैंडिंग पेज</h3>
+        <p>ऑर्डर, पूछताछ और WhatsApp लीड के लिए मोबाइल-रेडी पेज डिज़ाइन।</p>
+        <a href="services.html">विवरण देखें →</a>
+      </div>
+      <div class="card">
+        <h3>संपर्क और सपोर्ट</h3>
+        <p>सीधे WhatsApp लिंक, फ़ोन बटन और पूछताछ विकल्प के साथ तुरंत कनेक्ट करें।</p>
+        <a href="contact.html">संपर्क पेज खोलें →</a>
+      </div>
+    </div>
+
+    <section class="contact-box">
+      <h3>तुरंत संपर्क करें</h3>
+      <p>अपनी वेबसाइट या नए पेज के बारे में बात करने के लिए नीचे दिए गए बटन का उपयोग करें।</p>
+      <div class="btn-row">
+        <a class="btn btn-wa" href="https://wa.me/919034742555" target="_blank" rel="noopener">WhatsApp खोलें</a>
+        <a class="btn btn-call" href="tel:+919034742555">फ़ोन मिलाएँ</a>
+        <a class="btn btn-secondary" href="contact.html">पूरा संपर्क पेज</a>
+      </div>
+    </section>
+
+    <footer>
+      Bishnoi Web Design • संपर्क: +91 90347-42555
+    </footer>
+  </main>
+</body>
+</html>
